@@ -281,6 +281,7 @@ The `Generate AO Map` node uses PyTorch and automatically uses CUDA when availab
 - **[Texconv-Custom-DLL](https://github.com/matyalatte/Texconv-Custom-DLL)** by matyalatte: Cross-platform texconv DLL for fast in-process DDS conversion (MIT)
 - **[DirectXTex](https://github.com/microsoft/DirectXTex)** by Microsoft: DDS handling via `texconv.exe` fallback (MIT)
 - **[Blending in Detail](https://blog.selfshadow.com/publications/blending-in-detail/)** by Colin Barré-Brisebois and Stephen Hill: Normal map blending algorithms
+- **[chaiNNer](https://github.com/chaiNNer-org/chaiNNer)**: Inspiration for a lot of the nodes
 
 ---
 
