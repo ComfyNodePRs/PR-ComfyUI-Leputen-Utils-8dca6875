@@ -275,6 +275,12 @@ The `Generate AO Map` node uses PyTorch and automatically uses CUDA when availab
 
 ---
 
+## Known Issues
+
+- **BC5 DDS Loading**: BC5-compressed images can be saved but not loaded right now unfortunately. Attempting to load them will result in an error and needing to restart ComfyUI.
+
+---
+
 ## Acknowledgements
 
 - **[DeepBump-dml](https://github.com/lilquail/DeepBump-dml)**: ML-powered PBR map generation, forked from [DeepBump](https://github.com/HugoTini/DeepBump) by Hugo Tini (GPLv3)
